@@ -48,19 +48,19 @@
           <p><span>当前可见</span><strong id="galleryVisibleCount">5</strong><small>/ 5</small></p>
         </div>
         <div class="gallery-all-grid" id="galleryAllGrid">
-          <button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="0" data-license="licensed" data-museum="false">
+          <button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="0" data-license="licensed" data-museum="false" data-record-search="">
               <span class="gallery-all-item__media"><img src="/assets/archive/commons-carnivalcore-1.webp" alt="Miramar Ferris Wheel at night 20050213" loading="lazy" decoding="async" /><b>001</b></span>
               <span class="gallery-all-item__caption"><i>图像档案</i><strong>Miramar Ferris Wheel at night 20050213</strong><small>Yi-Ting Chen</small><em><span>Wikimedia Commons · 图像记录</span><span>CC BY-SA 2.0</span></em></span>
-            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="1" data-license="licensed" data-museum="false">
+            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="1" data-license="licensed" data-museum="false" data-record-search="">
               <span class="gallery-all-item__media"><img src="/assets/archive/commons-carnivalcore-2.webp" alt="Ferris wheel Nice Dec 2008 a" loading="lazy" decoding="async" /><b>002</b></span>
               <span class="gallery-all-item__caption"><i>图像档案</i><strong>Ferris wheel Nice Dec 2008 a</strong><small>Cayambe</small><em><span>Wikimedia Commons · 图像记录</span><span>CC BY-SA 3.0</span></em></span>
-            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="2" data-license="licensed" data-museum="false">
+            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="2" data-license="licensed" data-museum="false" data-record-search="">
               <span class="gallery-all-item__media"><img src="/assets/archive/commons-carnivalcore-3.webp" alt="Illuminated Ferris wheel, bouncing castle and carousel at night in a funfair in Vientiane, Laos" loading="lazy" decoding="async" /><b>003</b></span>
               <span class="gallery-all-item__caption"><i>图像档案</i><strong>Illuminated Ferris wheel, bouncing castle and carousel at night in a funfair in Vientiane, Laos</strong><small>Basile Morin</small><em><span>Wikimedia Commons · 图像记录</span><span>CC BY-SA 4.0</span></em></span>
-            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="3" data-license="public" data-museum="false">
+            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="3" data-license="public" data-museum="false" data-record-search="1960s-1970s">
               <span class="gallery-all-item__media"><img src="https://aesthetic-atlas-web.oss-cn-shanghai.aliyuncs.com/media/e0819db0577bbafbb9e0b8f60b2388a20ae20e9a3b94947efc8f75052822af0f.jpg?x-oss-process=image%2Fresize%2Cw_1400%2Fformat%2Cwebp%2Fquality%2Cq_82" alt="Matchbox label - Circus Clown Playing Violin - Soviet Union (circa 1960s) - MBP1187023665" loading="lazy" decoding="async" /><b>004</b></span>
               <span class="gallery-all-item__caption"><i>vintage circus clown poster</i><strong>Matchbox label - Circus Clown Playing Violin - Soviet Union (circa 1960s) - MBP1187023665</strong><small>Unknown (commercial matchbox manufacturer)</small><em><span>Wikimedia Commons</span><span>Public domain</span></em></span>
-            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="4" data-license="public" data-museum="false">
+            </button><button class="gallery-all-item" data-gallery-open="carnivalcore" data-gallery-index="4" data-license="public" data-museum="false" data-record-search="1920s-1930s">
               <span class="gallery-all-item__media"><img src="https://aesthetic-atlas-web.oss-cn-shanghai.aliyuncs.com/media/c1ac582291a730c2bcd8efdfc6d266e2b045b4b86a95da319ef2f6569572bbcb.jpg?x-oss-process=image%2Fresize%2Cw_1400%2Fformat%2Cwebp%2Fquality%2Cq_82" alt="Matchbox label - Circus Clown (circa 1920s) - MBP1472715142" loading="lazy" decoding="async" /><b>005</b></span>
               <span class="gallery-all-item__caption"><i>vintage circus clown poster</i><strong>Matchbox label - Circus Clown (circa 1920s) - MBP1472715142</strong><small>Unknown (commercial matchbox manufacturer)</small><em><span>Wikimedia Commons</span><span>Public domain</span></em></span>
             </button>
@@ -104,10 +104,10 @@
       <div class="gallery-lightbox__stage"><img id="galleryLightboxImage" alt="" /></div>
       <div class="gallery-lightbox__info">
         <div><h2 id="galleryLightboxTitle"></h2><p id="galleryLightboxMeta"></p></div>
-        <div class="gallery-lightbox__links"><span id="galleryLightboxLicense"></span><a id="galleryLightboxIiif" href="#app" target="_blank" rel="noreferrer" hidden>IIIF INFO.JSON</a><a id="galleryLightboxSource" href="#app" target="_blank" rel="noreferrer">查看原始来源 ↗</a></div>
+        <div class="gallery-lightbox__links"><span id="galleryLightboxLicense"></span><a id="galleryLightboxIiif" href="#app" target="_blank" rel="noreferrer" hidden>IIIF INFO.JSON</a><a id="galleryLightboxReference" href="#app" target="_blank" rel="noopener noreferrer" hidden>作品资料 ↗</a><a id="galleryLightboxSource" href="#app" target="_blank" rel="noreferrer">查看原始来源 ↗</a></div>
       </div>
       <div class="gallery-lightbox__controls"><button id="galleryPrevious" aria-label="上一张">←</button><button id="galleryNext" aria-label="下一张">→</button></div>
     </dialog>
 
     <div class="toast" id="toast" role="status"></div>
-<script type="module" src="/site-assets/app-74YR6GFV.js"></script></body></html>
+<script type="module" src="/site-assets/app-DOYO22IJ.js"></script></body></html>
